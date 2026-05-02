@@ -1,0 +1,63 @@
+# =============================================
+# Virtual Machine & Hypervisor Files
+# =============================================
+
+# VMware Workstation Pro
+*.vmdk
+*.vmx
+*.vmxf
+*.vmsd
+*.vmsn
+*.vmem
+*.nvram
+*.log
+*.lck/
+vmware-*.log
+*.vmss
+*.vmtm
+
+# VirtualBox (in case you use both)
+*.vdi
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+VirtualBox VMs/
+*.vbox
+*.vbox-prev
+
+# General VM files
+*.box
+*.qcow2
+*.qcow
+*.img
+*.raw
+
+# =============================================
+# Large Binary & Install Files
+# =============================================
+*.iso
+*.iso.sha256
+
+# =============================================
+# Security & Network Capture Files
+# =============================================
+*.pcap
+*.pcapng
+*.evtx
+*.log
+*.pcap.*
+
+# =============================================
+# OS & Editor Junk
+# =============================================
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
